@@ -17,5 +17,3 @@ Das Standard-Theme wird in der Datei `system/extensions/yellow-system.ini` festg
 ## Danksagung
 
 Diese Erweiterung enthält Open Sans von Steve Matteson. Danke für die schöne Schriftart.
-
-Hast du Fragen? [Hilfe finden](https://datenstrom.se/de/yellow/help/).

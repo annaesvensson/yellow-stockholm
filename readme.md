@@ -17,5 +17,3 @@ The default theme is defined in file `system/extensions/yellow-system.ini`. A di
 ## Acknowledgements
 
 This extension includes Open Sans by Steve Matteson. Thank you for the beautiful font.
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).

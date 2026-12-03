@@ -17,5 +17,3 @@ Standardtemat definieras i filen `system/extensions/yellow-system.ini`. Ett anna
 ## Tack
 
 Detta tillägg innehåller Open Sans av Steve Matteson. Tack för det vackra typsnittet.
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).
