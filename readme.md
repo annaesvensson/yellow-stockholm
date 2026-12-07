@@ -1,6 +1,6 @@
 # Stockholm 1.0.2
 
-Stockholm is a clean theme. Designed by Anna Svensson.
+Stockholm is a clean theme. Extension for Yellow. Designed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 

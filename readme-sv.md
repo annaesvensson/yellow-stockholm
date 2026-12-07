@@ -1,6 +1,6 @@
 # Stockholm 1.0.2
 
-Stockholm är ett rent tema. Designad av Anna Svensson.
+Stockholm är ett rent tema. Tillägg för Yellow. Designad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 

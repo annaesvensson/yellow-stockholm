@@ -1,6 +1,6 @@
 # Stockholm 1.0.2
 
-Stockholm ist ein schlichtes Theme. Entworfen von Anna Svensson.
+Stockholm ist ein schlichtes Theme. Erweiterung für Yellow. Entworfen von Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
